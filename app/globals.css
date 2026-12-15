@@ -3,7 +3,11 @@
 
 :root,
 [data-theme="dark"] {
-  /* SYRO Haute Gallery Palette — Smoked Oxblood-Umber, Imperial Bordeaux, Olive-Bronze & Warm Museum Silk */
+  --font-cormorant: 'Cormorant Garamond';
+  --font-jakarta: 'Plus Jakarta Sans';
+  --font-jetbrains: 'JetBrains Mono';
+
+  /* Sweat N Heal Haute Gallery Palette — Smoked Oxblood-Umber, Imperial Bordeaux, Olive-Bronze & Warm Museum Silk */
   --surface-950: #150D10;
   --surface-900: #1E1317;
   --surface-800: #2A1B20;
